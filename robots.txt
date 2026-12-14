@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://phpdeals.github.io/advault-ad-swipe-file-software-for-marketing-agencies-php-script/sitemap.xml
